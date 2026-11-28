@@ -14,7 +14,7 @@
             --white: #ffffff;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-        body { background-color: var(--bg-light); color: var(--text-dark); line-height: 1.6; }
+        body { background-color: var(--bg-light); color: var(--text-dark); line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column;}
         
         html[lang="fr"] .lang-ar { display: none !important; }
         html[lang="ar"] .lang-fr { display: none !important; }
@@ -112,8 +112,10 @@
 
         .contact-list { list-style: none; margin-top: 10px; }
         .contact-list li { padding: 8px 12px; border-bottom: 1px solid #edf2f7; }
-
-        footer { background: var(--primary); color: var(--white); text-align: center; padding: 22px 5%; margin-top: 40px; font-size: 0.92rem; }
+        
+        main {flex: 1;}
+        .tab-section.active-section {flex: 1;}
+        footer { background: var(--primary); color: var(--white); text-align: center; padding: 22px 5%; margin-top: auto; font-size: 0.92rem;}
         @media (max-width: 768px) { .hero-framed { height: 360px; } .hero-overlay h2 { font-size: 1.4rem; } }
     </style>
 </head>
