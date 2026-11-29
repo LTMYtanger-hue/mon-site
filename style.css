@@ -134,7 +134,7 @@ nav a.active-tab {
     border-radius: 10px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
     flex: 1;
-    min-width: 70vw;
+    min-width: 60vw;
 }
 
 .tab-section.active-section {
